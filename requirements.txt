@@ -1,0 +1,7 @@
+pandas
+plotly
+folium
+streamlit-folium
+geopy
+beautifulsoup4
+requests
